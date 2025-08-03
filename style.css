@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #c2a3f4;
+}
+.counter{
+    height: 280px;
+    min-width: 300px;
+    background: #fff;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.counter h2{
+    font-size: 36px;
+    letter-spacing: 0.8px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.count{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 4rem;
+    font-weight: 600;
+    color: #000;
+    margin: 10px 0;
+}
+.btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 10px;
+}
+.btn .decrement,
+.btn .increment{
+    width: 54px;
+    font-size: 32px;
+    border-radius: 50px;
+
+}
+.btn .reset{
+    width: 100px;
+    font-size: 22px;
+    border-radius: 25px;
+    background: #c3c3c3;
+    text-transform: uppercase;
+}
+.btn .decrement,
+.btn .increment,
+.btn .reset{
+     height: 50px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-weight: 600;
+     color: #fff;
+     cursor: pointer;
+     user-select: none;
+}
+.btn .decrement{
+    background: #c32f2f;
+}
+.btn .increment{
+    background: #1ad254;
+}
+
+.btn .decrement:active,
+.btn .increment:active{
+   opacity: 0.0;
+}
